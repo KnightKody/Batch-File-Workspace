@@ -1,5 +1,5 @@
 # Batch-File-Workspace
-This is a compilation of files I've worked on using the programming language batch for the sake of getting around restrictions involving coding on my company computer.
+This is a compilation of files I've worked on using the programming language batch for the sake of getting around restrictions involving coding on my company computer. Yes, I'm aware if the jump in difficulty between the first two and the other files. It's crazy what being bored, and a wasted skillset at a company can do to somebody.
 
 ## Program Descriptions
 - File name : Hello_World.bat
